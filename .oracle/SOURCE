@@ -1,0 +1,4 @@
+upstream: https://github.com/spieglt/FlyingCarpet
+commit: 0db145d494c6cbb0dcfbd17215a9317bd41f39ff
+license: GPL-3.0
+Unmodified snapshot except that .github/workflows was emptied.
